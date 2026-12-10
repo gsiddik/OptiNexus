@@ -1,6 +1,6 @@
 {
   "manifest_version": "2.0",
-  "revision": "r0604ad4a3631",
+  "revision": "rc53f5337b0a7",
   "application_code": "optifleet",
   "application": {
     "application_code": "optifleet",
@@ -8,6 +8,9 @@
     "description": "Fleet, workshop and work-order operations.",
     "frontend_url": "http://fleet.localtest.me:5173"
   },
+  "entitlement_limit_keys": [
+    "user_limit"
+  ],
   "capabilities": [
     {
       "type": "MODULE",

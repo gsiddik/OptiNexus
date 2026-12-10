@@ -32,6 +32,7 @@ class EcosystemCatalogSeederTest extends TestCase
             $this->assertSame(Application::STATUS_PUBLISHED, $application->status);
             $this->assertGreaterThan(0, Capability::query()->where('application_id', $application->id)->count(), "{$code} has capabilities");
             $this->assertGreaterThan(0, Permission::query()->where('application_id', $application->id)->count(), "{$code} has permissions");
+            $this->assertContains('user_limit', $application->metadata['manifest']['entitlement_limit_keys'] ?? [], "{$code} declares tenant seats");
         }
 
         $this->assertTrue(EventCatalogEntry::query()->where('event_key', 'like', 'optiaccounting.%')->exists());

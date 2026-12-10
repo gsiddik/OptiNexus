@@ -1,6 +1,6 @@
 {
     "manifest_version": "2.0",
-    "revision": "r6d6605308e4e",
+    "revision": "r42573fb6c8e1",
     "application_code": "optideli",
     "application": {
         "application_code": "optideli",
@@ -8,6 +8,9 @@
         "description": "Transport management: orders, dispatch, trip execution, yard and freight audit.",
         "frontend_url": "http://deli.localtest.me:5200"
     },
+    "entitlement_limit_keys": [
+        "user_limit"
+    ],
     "capabilities": [
         {
             "type": "MODULE",
